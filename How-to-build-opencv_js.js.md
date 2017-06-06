@@ -17,4 +17,16 @@ $ cd build_js
 $ cmake -D CMAKE_TOOLCHAIN_FILE=${EMSCRIPTEN}/cmake/Modules/Platform/Emscripten.cmake -D CMAKE_BUILD_TYPE=Debug -D CMAKE_INSTALL_PREFIX=/usr/local ..
 $ make -j7
 ```
+## Test
+```sh
+$ cd bin
+$ python server.py
+```
 
+Launch browser to `http://localhost:8000`.
+
+Tests include:
+* tests.html
+* features_2d.html
+* img_proc.html
+* face_detect.html
