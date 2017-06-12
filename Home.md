@@ -18,6 +18,7 @@ $ cmake -D CMAKE_TOOLCHAIN_FILE=${EMSCRIPTEN}/cmake/Modules/Platform/Emscripten.
 $ make -j7
 ```
 ## Test
+### In browser
 ```sh
 $ cd bin
 $ python server.py
@@ -30,3 +31,10 @@ Tests include:
 * features_2d.html
 * img_proc.html
 * face_detect.html
+
+### In node
+```sh
+$ cd bin
+$ npm install
+$ node tests.js
+```
