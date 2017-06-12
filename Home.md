@@ -32,7 +32,7 @@ Tests include:
 * img_proc.html
 * face_detect.html
 
-### In node
+### In Node.js
 ```sh
 $ cd bin
 $ npm install
