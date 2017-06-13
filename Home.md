@@ -38,3 +38,15 @@ $ cd bin
 $ npm install
 $ node tests.js
 ```
+
+## Build Documentation
+This will create offline version of OpenCV's complete official documentation in HTML.
+First, install Doxygen (a documentation generation tool).
+```sh
+$ apt-get install doxygen
+```
+Then, in build_js folder
+```sh
+$ make doxygen
+```
+Then open doc/doxygen/html/index.html in the browser.
