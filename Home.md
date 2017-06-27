@@ -14,14 +14,14 @@ $ git clone https://github.com/huningxin/opencv.git
 $ cd opencv
 $ mkdir build_js
 $ cd build_js
-$ cmake -D CMAKE_TOOLCHAIN_FILE=${EMSCRIPTEN}/cmake/Modules/Platform/Emscripten.cmake -D CMAKE_BUILD_TYPE=Debug -D CMAKE_INSTALL_PREFIX=/usr/local ..
+$ cmake -D CMAKE_TOOLCHAIN_FILE=${EMSCRIPTEN}/cmake/Modules/Platform/Emscripten.cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..
 $ make -j7
 ```
 ## Test
 ### In browser
 ```sh
 $ cd bin
-$ python server.py
+$ python serve.py
 ```
 
 Launch browser to `http://localhost:8000`.
