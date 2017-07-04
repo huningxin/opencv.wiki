@@ -45,11 +45,12 @@ First, install Doxygen (a documentation generation tool).
 ```sh
 $ apt-get install doxygen
 ```
+Append `-D BUILD_DOCS=True` to the `cmake` command line.
 Then, in build_js folder
 ```sh
 $ make doxygen
 ```
-Then open doc/doxygen/html/index.html in the browser.
+After build succeeds, open `doc/doxygen/html/index.html` in the browser.
 
 ## API list
 https://docs.google.com/spreadsheets/d/1uUbKcXBRVDX9oHp6cTCvvSqozqz42BaRcznwxwGFUEM/edit#gid=0
