@@ -50,7 +50,7 @@ Then, in build_js folder
 ```sh
 $ make doxygen
 ```
-After build succeeds, open `doc/doxygen/html/index.html` in the browser.
+After build succeeds, open `build_js/doc/doxygen/html/index.html` in the browser.
 
 ## API list
 https://docs.google.com/spreadsheets/d/1uUbKcXBRVDX9oHp6cTCvvSqozqz42BaRcznwxwGFUEM/edit#gid=0
