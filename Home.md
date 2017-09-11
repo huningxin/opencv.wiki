@@ -1,9 +1,8 @@
-## Install Emscripten
+## Installing Emscripten
 
-Follow step 2, 3, 4 of
-https://github.com/ucisysarch/opencvjs#how-to-build
+To Install Emscripten, follow instructions of [Emscripten SDK](https://kripken.github.io/emscripten-site/docs/getting_started/downloads.html)
 
-## Download code
+## Downloading code
 
 ```sh
 $ git clone https://github.com/huningxin/opencv.git
@@ -11,26 +10,20 @@ $ git clone https://github.com/huningxin/opencv.git
 
 ## Build
 ```sh
-$ cd opencv
-$ mkdir build_js
-$ cd build_js
-$ cmake -D CMAKE_TOOLCHAIN_FILE=${EMSCRIPTEN}/cmake/Modules/Platform/Emscripten.cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local ..
-$ make -j7
+$ python ./platforms/js/build_js.py build_js .
 ```
 ## Test
 ### In browser
 ```sh
+$ python ./platforms/js/build_js.py build_js . --build_test
 $ cd bin
-$ python serve.py
+$ http-server
 ```
 
-Launch browser to `http://localhost:8000`.
+Launch browser to `http://localhost:8080`.
 
 Tests include:
 * tests.html
-* features_2d.html
-* img_proc.html
-* face_detect.html
 
 ### In Node.js
 ```sh
@@ -45,10 +38,9 @@ First, install Doxygen (a documentation generation tool).
 ```sh
 $ apt-get install doxygen
 ```
-Append `-D BUILD_DOCS=True` to the `cmake` command line.
-Then, in build_js folder
+Then, execute command
 ```sh
-$ make doxygen
+$ python ./platforms/js/build_js.py build_js . --build_doc
 ```
 After build succeeds, open `build_js/doc/doxygen/html/index.html` in the browser.
 
