@@ -10,12 +10,12 @@ $ git clone https://github.com/huningxin/opencv.git
 
 ## Build
 ```sh
-$ python ./platforms/js/build_js.py build_js .
+$ python ./platforms/js/build_js.py build_js
 ```
 ## Test
 ### In browser
 ```sh
-$ python ./platforms/js/build_js.py build_js . --build_test
+$ python ./platforms/js/build_js.py build_js --build_test
 $ cd bin
 $ http-server
 ```
@@ -40,7 +40,7 @@ $ apt-get install doxygen
 ```
 Then, execute command
 ```sh
-$ python ./platforms/js/build_js.py build_js . --build_doc
+$ python ./platforms/js/build_js.py build_js --build_doc
 ```
 After build succeeds, open `build_js/doc/doxygen/html/index.html` in the browser.
 
