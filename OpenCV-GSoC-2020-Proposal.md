@@ -44,5 +44,5 @@
       * [JavaScript module](https://github.com/opencv/opencv/tree/master/modules/js)
       * [OpenCV.js tutorials](https://docs.opencv.org/master/d5/d10/tutorial_js_root.html)
     * ***Skills Required:*** C++, JavaScript, HTML, WebGL, WebGPU, OpenCL, Vulkan, Halide.
-    * ***Possible Mentors:*** (OpenCV GPU expert), Ningxin Hu
+    * ***Possible Mentors:*** (OpenCV GPU expert to be added), Ningxin Hu
     * ***Difficulty:*** Hard
