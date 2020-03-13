@@ -40,7 +40,7 @@
    * ***Resources:***
       * [WebGPU](https://gpuweb.github.io/gpuweb/)
       * [WSL](https://gpuweb.github.io/WSL/)
-      * [OpenCV halide: https://docs.opencv.org/3.4/de/d37/tutorial_dnn_halide.html)
+      * [OpenCV halide](https://docs.opencv.org/3.4/de/d37/tutorial_dnn_halide.html)
       * [JavaScript module](https://github.com/opencv/opencv/tree/master/modules/js)
       * [OpenCV.js tutorials](https://docs.opencv.org/master/d5/d10/tutorial_js_root.html)
     * ***Skills Required:*** C++, JavaScript, HTML, WebGL, WebGPU, OpenCL, Vulkan, Halide.
