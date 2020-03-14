@@ -6,6 +6,7 @@
       * Refactory the js perf test framework for better code reuse
       * Add more perf tests for kernels of imgproc, dnn and objectdetect modules
       * Fix any potential perf issues due to new perf tests
+      * Create sample code of OpenCV.js loader that can detect browser features and load according OpenCV.js build, e.g. SIMD-enabled or SIMD-disabled.
    * ***Resources:***
       * [Improve the performance of JavaScript version of OpenCV.js (GSoC 2019)](https://gist.github.com/Wenzhao-Xiang/8636e239c20e0eda839833f9d363828e)
       * [WebAssembly SIMD](https://www.chromestatus.com/feature/6533147810332672)
