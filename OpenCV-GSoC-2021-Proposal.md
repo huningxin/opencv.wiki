@@ -8,12 +8,12 @@
       * Create the performance test of OpenCV.js dnn module, collect and analyze the performance numbers of different implementations including WebAssembly, WebNN and native.
 
   * ***Resources:***
-         * OpenCV js module: https://github.com/opencv/opencv/tree/master/modules/js
-         * OpenCV.js dnn tutorials: https://docs.opencv.org/master/d0/db7/tutorial_js_table_of_contents_dnn.html
-         * WebNN API spec: https://webmachinelearning.github.io/webnn/  
-         * WebNN samples: https://github.com/webmachinelearning/webnn-samples 
-         * WebNN native implementation: https://github.com/webmachinelearning/webnn-native 
-         * WebNN talk @ W3C WebML workshop: https://www.w3.org/2020/06/machine-learning-workshop/talks/access_purpose_built_ml_hardware_with_web_neural_network_api.html
+      * OpenCV js module: https://github.com/opencv/opencv/tree/master/modules/js
+      * OpenCV.js dnn tutorials: https://docs.opencv.org/master/d0/db7/tutorial_js_table_of_contents_dnn.html
+      * WebNN API spec: https://webmachinelearning.github.io/webnn/  
+      * WebNN samples: https://github.com/webmachinelearning/webnn-samples 
+      * WebNN native implementation: https://github.com/webmachinelearning/webnn-native 
+      * WebNN talk @ W3C WebML workshop: https://www.w3.org/2020/06/machine-learning-workshop/talks/access_purpose_built_ml_hardware_with_web_neural_network_api.html
 
    * ***Skills Required:*** C++, JavaScript, WebAssembly, Deep Learning
    * ***Possible Mentors:*** Ningxin Hu
